@@ -4,6 +4,9 @@ All notable changes to Pi Annotate.
 
 ## [Unreleased]
 
+### Fixed
+- Pinned the development and CI Pi host to 1.8.0, replacing vulnerable cross-spawn 7.0.6 with 7.1.2. The wildcard host peer remains compatible with older Pi APIs; users must update their separate Pi host for its security fixes.
+
 ### Breaking
 - Renamed the extension command to use the Session chooser vocabulary; reassign a previously customized shortcut if Chrome does not carry it forward.
 - Replaced the same-machine Native Messaging transport with a broker-only authenticated flow. Existing browser installations must load the broker-based extension, connect it to a Tailscale Serve or same-machine loopback endpoint, and grant endpoint-scoped host access.
