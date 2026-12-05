@@ -41,6 +41,8 @@ The browser lists only currently available annotation sessions. Routing uses an 
 pi install git:github.com/dasomji/pi-annotate-remote
 ```
 
+Use Pi 1.8.0 or newer for host security fixes, including patched Windows process spawning. The wildcard peer range preserves API compatibility with older hosts; updating this extension does not upgrade a separately installed Pi host.
+
 Restart Pi after installation.
 
 ### 2. Load the browser extension
@@ -234,6 +236,8 @@ npm run install:e2e
 npm run test:e2e
 npm pack --dry-run
 ```
+
+Development and CI pin Pi host 1.8.0 in `devDependencies` and the lockfile.
 
 `check` checks every JavaScript/TypeScript file for syntax, type-checks the Pi integration and annotation processing modules, and checks version consistency. `typecheck` runs the TypeScript check alone.
 
