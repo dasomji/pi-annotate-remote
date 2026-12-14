@@ -53,8 +53,8 @@
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "1.8.0",
-    "@playwright/test": "^1.62.1",
-    "@types/node": "^22.20.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.20.8",
     "typescript": "^7.0.2"
   }
 }
