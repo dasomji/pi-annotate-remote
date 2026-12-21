@@ -9,3 +9,12 @@ Precedents and rule-based actions for this repository (kitchen trust skill).
 - Scope: this PR only; squash merge after green CI on the head; an exact revert is covered on failure.
 - Rule: R1.
 - Link: https://github.com/dasomji/pi-annotate-remote/pull/17
+
+## 2026-12-21 · Merge #18 (weekly dependency update) under R1
+
+- Case: weekly dependency PR #18 changes only dev dependencies in `package-lock.json`: `@playwright/test` 1.66.0 → 1.66.1 and `typescript` 7.0.2 → 7.1.2. No runtime effect. Undone by an exact revert; nothing deploys on merge.
+- Proposal: audit run 2026-12-21; cross-family consequence check (Claude Opus): agree, covered.
+- Decision: rule R1 (dependency PRs, level 3) in the installed register, kitchen release 9d0f05a2ae.
+- Scope: this PR only; squash merge after green CI on the exact head carrying this entry; an exact revert is covered on failure.
+- Rule: R1.
+- Link: https://github.com/dasomji/pi-annotate-remote/pull/18
